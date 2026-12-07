@@ -20,7 +20,7 @@ PanelSizes=16,22,24,32,48,64
 DialogDefault=48
 DialogSizes=16,22,24,32,48,64
 
-Directories=scalable/apps,scalable/games,scalable/devices,scalable/mimetypes,scalable/places,16/devices,16/places,16/panel,aliases/apps
+Directories=scalable/apps,scalable/games,scalable/devices,scalable/mimetypes,scalable/folders,scalable/system,scalable/web,16/devices,16/places,16/panel,aliases/apps,aliases/devices,aliases/games,aliases/mimetypes,aliases/web
 
 [scalable/apps]
 Context=Applications
@@ -57,8 +57,22 @@ MinSize=1
 MaxSize=512
 Type=Scalable
 
+[scalable/folders]
+Context=folders
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[scalable/web]
+Context=web
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
+
 [16/places]
-Context=Places
+Context=Folders
 Size=16
 MinSize=8
 MaxSize=16
@@ -81,6 +95,34 @@ Type=Scalable
 [aliases/apps]
 Context=Applications
 Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[aliases/devices]
+Context=Devices
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[aliases/games]
+Context=Games
+Size=192
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[aliases/mimetypes]
+Context=MimeTypes
+Size=512
+MinSize=1
+MaxSize=512
+Type=Scalable
+
+[aliases/web]
+Context=web
+Size=512
 MinSize=1
 MaxSize=512
 Type=Scalable
